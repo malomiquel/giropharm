@@ -1,12 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Chalet-LondonNineteenSixty";
+  src: url("/fonts/Chalet LondonNineteenSixty Regular/Chalet LondonNineteenSixty Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --green-primary: #00A651;
-  --green-dark: #007A3D;
-  --green-light: #E8F5E9;
-  --green-50: #f0fdf4;
-  --green-warm: #2D8B57;
+  --green-primary: #97D700;
+  --green-dark: #78AA00;
+  --green-light: #F2FAD6;
+  --green-50: #f7fde8;
+  --green-warm: #85C000;
   --plum: #4B3041;
   --plum-light: #6B4D5E;
   --cream: #FDFAF5;
@@ -37,8 +44,8 @@
   --color-gray-text: var(--gray-text);
   --color-coral: var(--coral);
   --color-sky: var(--sky);
-  --font-sans: 'Plus Jakarta Sans', sans-serif;
-  --font-serif: 'DM Serif Display', serif;
+  --font-sans: "Chalet-LondonNineteenSixty", sans-serif;
+  --font-serif: "Chalet-LondonNineteenSixty", serif;
 }
 
 body {
